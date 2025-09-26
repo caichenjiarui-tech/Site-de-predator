@@ -1,0 +1,177 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header{
+    width: 100%;
+    height: 110px;
+    background-color: rgb(244, 245, 246);
+    display: flex;
+    justify-content: space-between;
+}
+p:hover{
+    color: rgb(212, 189, 20);
+}
+
+.logoCadre{
+    width: 10%;
+    height: 100px;
+    background-color: rgb(244, 245, 246);
+    justify-content: center;
+    align-items: center;
+
+}
+
+.bouttoncadre{
+    width: 73%;
+    height: 60px;
+    background-color: rgb(244, 245, 246);
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    
+    
+}
+
+
+.ACCUEIL{
+    width: 10% ;
+    font-size: 15px;
+    color: rgb(7, 6, 6);
+    justify-content: center;
+    
+   }
+.SERVICES{
+    font-size: 15px;
+    color: rgb(7, 6, 6);
+    justify-content: center;
+}
+.contact{
+    font-size: 15px;
+    color: rgb(7, 6, 6);
+    justify-content: center;==
+}
+.produits{
+    font-size: 15px;
+    color: rgb(7, 6, 6);
+    justify-content: center;
+}
+
+
+
+   
+.main{
+    width: 100%;
+    height: 250px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    font-size:35px;
+    
+}
+
+.soustitre{
+    font-size: 20px;
+    color: rgb(122, 116, 116);
+    display: flex;
+    justify-content: center;
+    height: 150px;
+    padding: 25px;
+    flex-direction: column;
+    margin: 20px;
+
+}
+.d{
+    font-size: 35px;
+    color: rgb(209, 149, 8);
+    justify-content: center;
+    width: 100%;
+    display: flex;
+}
+
+.bouttoncadre1{
+    width: 100%;
+    height: 40px;
+    background-color: rgb(244, 245, 246);
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+    margin-left: 0px;
+    font-size: small;
+    align-items: center;
+
+    
+    
+}
+
+.qdb{
+    font-size: 27px;
+    color: rgb(7, 6, 6);
+    justify-content: center;
+    align-items: flex-start;
+    display: flex;
+    
+   }
+   .photo{
+    height: 20%;
+    width:105%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 100px;
+    
+   }
+
+   .Gants{
+    height: 20%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 25px;
+    
+   }
+
+   .craie{
+    height: 20%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 40px;
+    padding: 100px;
+    
+   }
+   .etuis{
+    height: 20%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 43px;
+    padding: 6px;
+    
+   }
+   .shirt{
+    height: 20%;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 46px;
+    padding: 100px;
+    
+   }
+
+   .lien{
+    font-size: 30px;
+    color: rgb(7, 6, 6);
+    justify-content: flex-end;
+    align-items: center;
+    display: flex;
+   }
+   
+  
